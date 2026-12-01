@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "picked",
+  "displayName": "Picked",
+  "version": "1.0.0",
+  "description": "Find the local businesses that need what you sell, right now: proof from their own site, why now, the owner, a direct phone and a first message.",
+  "author": { "name": "Picked", "email": "support@picked.to", "url": "https://picked.to" },
+  "homepage": "https://picked.to",
+  "documentationUrl": "https://picked.to/llms.txt",
+  "privacyPolicyUrl": "https://picked.to/privacy",
+  "termsOfServiceUrl": "https://picked.to/terms",
+  "license": "MIT",
+  "keywords": ["leads", "prospecting", "sales", "local business", "google maps", "lead generation"],
+  "mcpServers": { "picked": { "type": "http", "url": "https://picked.to/api/mcp" } }
+}

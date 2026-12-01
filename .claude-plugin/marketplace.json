@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "picked",
+  "description": "Find the local businesses that need what you sell, right now, with proof.",
+  "owner": { "name": "Picked", "email": "support@picked.to", "url": "https://picked.to" },
+  "plugins": [
+    { "name": "picked", "source": "./plugins/picked", "category": "productivity", "tags": ["leads", "prospecting", "sales", "local-business", "mcp"] }
+  ]
+}
