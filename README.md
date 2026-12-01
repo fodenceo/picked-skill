@@ -36,11 +36,12 @@ npx skills add fodenceo/picked-skill
 - "Which dentists in Miami are hiring a receptionist?"
 - "Here are my three best clients: find 50 more like them."
 - "Mark Sunset North Plumbing as contacted and remind me in two weeks."
+- "Watch this list and tell me every Monday who is new."
 
 ## Tools
 
 `try_free` · `get_free_sample` · `list_projects` · `add_project` · `find_customers` ·
-`find_like_my_customers` · `get_search` · `update_pick` · `get_usage` · `top_up`
+`find_like_my_customers` · `get_search` · `watch_search` · `update_pick` · `get_usage` · `top_up`
 
 Searches and top ups always wait for your yes. Full reference: https://picked.to/llms.txt
 
