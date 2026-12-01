@@ -1,5 +1,7 @@
 # Picked for your AI agent
 
+[![mcptry](https://mcptry.com/badge/to.picked/picked)](https://mcptry.com/servers/to.picked/picked)
+
 **Find the local businesses that need what you sell, right now.** Picked reads every local business on
 Google Maps and their own websites, and keeps only the ones that show they need it. Each one comes with
 the proof (a line quoted word for word from their site), why now (hiring, running ads, bad reviews with no
